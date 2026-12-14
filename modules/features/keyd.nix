@@ -20,6 +20,17 @@
           };
         };
       };
+      keyboards."logitech" = {
+        ids = ["046d:4002"];
+        settings = {
+          main = {
+            capslock = "overload(control, esc)";
+            leftalt = "leftmeta";
+            leftmeta = "leftalt";
+            rightcontrol = "capslock";
+          };
+        };
+      };
     };
   };
 }
