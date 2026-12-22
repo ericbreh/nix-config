@@ -35,6 +35,7 @@
 
       vscode
       obsidian
+      code-cursor
 
       rnote
       inkscape

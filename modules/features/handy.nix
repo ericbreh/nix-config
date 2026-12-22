@@ -6,7 +6,6 @@
   flake.modules.homeManager.handy = {pkgs, ...}: {
     home.packages = [
       pkgs.handy
-      pkgs.wtype
     ];
   };
 }
